@@ -171,16 +171,16 @@
             <span class="mockup-dot"></span>
             <span class="mockup-dot"></span>
             <span class="mockup-dot"></span>
-            <span class="mockup-url">apple.com</span>
+            <span class="mockup-url">apple-clone-nu-ten.vercel.app</span>
           </div>
-          <div class="mockup-screen">
-            <p class="mockup-logo"> Apple</p>
+          <div class="mockup-screen preview-screen">
+            <img class="project-preview-image apple-preview-image" src="images/apple-clone-preview.png" alt="Preview of the Apple Website Clone homepage" loading="lazy">
           </div>
         </div>
         <div class="project-info">
           <div class="project-top">
             <span class="project-number">01</span>
-            <span class="project-status">Completed</span>
+            <span class="project-status live-status">Live</span>
           </div>
           <h3 class="project-title">Apple Website Clone</h3>
           <p class="project-desc">
@@ -194,7 +194,7 @@
             <span class="tag">CSS</span>
           </div>
           <div class="project-links">
-            <a href="#" class="btn-project-primary">Live Preview ↗</a>
+            <a href="https://apple-clone-nu-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project-primary">Live Preview ↗</a>
             <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
               <i class="fab fa-github"></i> GitHub
             </a>
@@ -239,14 +239,14 @@
 
       <!-- 03 — Portfolio -->
       <div class="project-card">
-        <div class="project-thumb portfolio-thumb">
+        <div class="project-thumb portfolio-thumb preview-thumb">
           <div class="thumb-mockup-bar">
             <span class="thumb-dot"></span>
             <span class="thumb-dot"></span>
             <span class="thumb-dot"></span>
-            <span class="thumb-url">davidagbor.dev</span>
+            <span class="thumb-url">portfolio-flax-phi-99.vercel.app</span>
           </div>
-          <p class="thumb-logo">Portfolio</p>
+          <img class="project-preview-image thumb-preview-image portfolio-preview-image" src="images/portfolio-preview.png" alt="Preview of David Agbor's portfolio homepage" loading="lazy">
         </div>
         <div class="project-info-small">
           <div class="project-top">
@@ -264,7 +264,7 @@
             <span class="tag">CSS</span>
           </div>
           <div class="project-links">
-            <a href="#" class="btn-project-primary">Live ↗</a>
+            <a href="https://portfolio-flax-phi-99.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project-primary">Live Preview ↗</a>
             <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
               <i class="fab fa-github"></i> GitHub
             </a>
@@ -400,6 +400,7 @@
           <textarea class="form-input form-textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea>
         </div>
         <button type="submit" class="btn-primary contact-submit">Send Message ↗</button>
+        <p class="form-status" aria-live="polite"></p>
       </form>
     </div>
   </section>
@@ -408,6 +409,50 @@
   <footer class="footer">
     <p>Designed &amp; Built by <span>David Agbor</span> · 2026</p>
   </footer>
+
+
+  <script>
+    const contactForm = document.querySelector('.contact-form');
+
+    if (contactForm) {
+      const statusMessage = contactForm.querySelector('.form-status');
+      const submitButton = contactForm.querySelector('.contact-submit');
+      const defaultButtonText = submitButton.textContent;
+
+      contactForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        statusMessage.textContent = 'Sending...';
+        statusMessage.className = 'form-status';
+        submitButton.disabled = true;
+        submitButton.textContent = 'Sending...';
+
+        try {
+          const response = await fetch(contactForm.action, {
+            method: contactForm.method,
+            body: new FormData(contactForm),
+            headers: {
+              Accept: 'application/json'
+            }
+          });
+
+          if (!response.ok) {
+            throw new Error('Formspree request failed');
+          }
+
+          contactForm.reset();
+          statusMessage.textContent = 'Message sent. I will get back to you soon.';
+          statusMessage.classList.add('success');
+        } catch (error) {
+          statusMessage.textContent = 'Message did not send. Please try again.';
+          statusMessage.classList.add('error');
+        } finally {
+          submitButton.disabled = false;
+          submitButton.textContent = defaultButtonText;
+        }
+      });
+    }
+  </script>
 
 </body>
 </html>
