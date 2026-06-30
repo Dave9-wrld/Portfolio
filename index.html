@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Agbor — Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="bg-effects">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+  <label for="nav-toggle" class="nav-overlay"></label>
+
+
+  <nav>
+    <span class="nav-logo">David Agbor</span>
+    <ul class="nav-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#socials">Socials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#contact"><button class="btn-contact-nav">Contact</button></a>
+      <label for="nav-toggle" class="nav-hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+  </nav>
+
+  
+  <section class="hero">
+    <div class="hero-left">
+      <h1 class="hero-title">
+        Hey there, I'm<br>
+        David Agbor
+      </h1>
+      <p class="hero-desc">
+        I'm a frontend developer based in Port Harcourt who crafts clean,
+        responsive interfaces — and actively levelling up into full-stack
+        with Python &amp; Django.
+      </p>
+      <p class="hero-tagline">I build cool stuff.</p>
+      <div class="hero-btns">
+        <a href="#projects"><button class="btn-primary">View Projects ↓</button></a>
+        <a href="#contact"><button class="btn-secondary">Let's Talk</button></a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="image-circle">
+        <img src="images/WhatsApp Image 2026-06-23 at 8.56.39 AM.jpeg" alt="David Agbor" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="images/WhatsApp Image 2026-06-15 at 10.18.44 AM.jpeg" alt="David Agbor" class="about-img">
+    </div>
+    <div class="about-content">
+      <p class="section-label">About Me</p>
+      <h2 class="about-title">A bit about<br>who I am</h2>
+      <p class="about-text">
+        I'm David, a frontend developer based in Port Harcourt with a strong eye
+        for clean layouts, responsive design, and interfaces that actually feel good
+        to use. I love turning ideas into real, working websites.
+      </p>
+      <p class="about-text">
+        Currently completing my SIWES industrial training at Loctech PH while
+        studying Computer Science at the University of Port Harcourt. Outside of
+        code, I create content for my YouTube channel .
+      </p>
+      <p class="stack-label">Stack & Tools</p>
+      <div class="stack-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Python</span>
+        <span class="tag">Django</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <p class="section-label">My Skills</p>
+    <h2 class="skills-title">What I bring<br>to the table</h2>
+
+    <p class="skills-subtitle">Frontend</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-icon">&lt;/&gt;</span>
+        <div class="skill-ring" style="--percent: 90;"><span class="ring-text"></span></div>
+        <p class="skill-label">HTML</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">{ }</span>
+        <div class="skill-ring" style="--percent: 85;"><span class="ring-text"></span></div>
+        <p class="skill-label">CSS</p>
+      </div>
+      <div class="skill-card">
+        <span class="learning-badge">Learning</span>
+        <span class="skill-icon">JS</span>
+        <div class="skill-ring" style="--percent: 30;"><span class="ring-text"></span></div>
+        <p class="skill-label">JavaScript</p>
+      </div>
+    </div>
+
+    <p class="skills-subtitle">Backend &amp; Tools</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="learning-badge">Learning</span>
+        <span class="skill-icon">PY</span>
+        <div class="skill-ring" style="--percent: 55;"><span class="ring-text"></span></div>
+        <p class="skill-label">Python</p>
+      </div>
+      <div class="skill-card">
+        <span class="learning-badge">Learning</span>
+        <span class="skill-icon">DJ</span>
+        <div class="skill-ring" style="--percent: 40;"><span class="ring-text"></span></div>
+        <p class="skill-label">Django</p>
+      </div>
+    </div>
+
+    <p class="stack-label">Tools I Use</p>
+    <div class="marquee">
+      <div class="marquee-track">
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+        <span class="tag">VS Code</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <p class="section-label">My Projects</p>
+    <h2 class="projects-title">Things I've<br>built</h2>
+
+    <div class="projects-grid">
+
+      <!-- 01 — Apple Clone (Featured) -->
+      <div class="project-card featured">
+        <div class="project-mockup">
+          <div class="mockup-bar">
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-url">apple.com</span>
+          </div>
+          <div class="mockup-screen">
+            <p class="mockup-logo"> Apple</p>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h3 class="project-title">Apple Website Clone</h3>
+          <p class="project-desc">
+            A pixel-perfect replica of apple.com built entirely with HTML and CSS.
+            Features a fully responsive navbar with pure CSS hover dropdowns, frosted
+            glass effects, a CSS-only mobile hamburger menu, and a frosted backdrop
+            that dims on nav hover — zero JavaScript throughout.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project-primary">Live Preview ↗</a>
+            <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 — Opay Clone -->
+      <div class="project-card">
+        <div class="project-thumb opay-thumb">
+          <div class="thumb-mockup-bar">
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-url">opay.africa</span>
+          </div>
+          <p class="thumb-logo">Opay</p>
+        </div>
+        <div class="project-info-small">
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h3 class="project-title">Opay Website Clone</h3>
+          <p class="project-desc">
+            A responsive clone of Opay's fintech landing page built with pure HTML
+            and CSS. Practised complex layouts, nth-child selectors, and mobile-first
+            responsive design across multiple breakpoints.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project-primary">Live Preview ↗</a>
+            <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 — Portfolio -->
+      <div class="project-card">
+        <div class="project-thumb portfolio-thumb">
+          <div class="thumb-mockup-bar">
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-url">davidagbor.dev</span>
+          </div>
+          <p class="thumb-logo">Portfolio</p>
+        </div>
+        <div class="project-info-small">
+          <div class="project-top">
+            <span class="project-number">03</span>
+            <span class="project-status live-status">Live</span>
+          </div>
+          <h3 class="project-title">Personal Portfolio</h3>
+          <p class="project-desc">
+            The site you're on right now. Designed and built from scratch with pure
+            HTML and CSS — animated skill rings, CSS-only hamburger nav, drifting
+            background orbs, marquee scrolling, and Formspree contact integration.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project-primary">Live ↗</a>
+            <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <p class="section-label">Experience</p>
+    <h2 class="experience-title">My journey<br>so far</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <span class="timeline-date">2026 — Present</span>
+            <span class="current-badge">Current</span>
+          </div>
+          <h3 class="timeline-role">Frontend Developer Intern</h3>
+          <p class="timeline-company">Loctech PH · Port Harcourt</p>
+          <p class="timeline-desc">
+            Completing SIWES industrial training, building real-world web interfaces
+            and deepening my skills in HTML, CSS, Python and Django as part of my
+            Computer Science degree at the University of Port Harcourt.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <span class="timeline-date">2023 — Present</span>
+          </div>
+          <h3 class="timeline-role">BSc Computer Science</h3>
+          <p class="timeline-company">University of Port Harcourt</p>
+          <p class="timeline-desc">
+            Studying core Computer Science fundamentals including data structures,
+            algorithms, mobile app development (.NET MAUI), NoSQL databases (MongoDB),
+            and software engineering principles.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">Algorithms</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">Mobile Dev</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SOCIALS -->
+  <section class="socials" id="socials">
+    <p class="section-label">Socials</p>
+    <h2 class="socials-title">Find me<br>online</h2>
+    <div class="socials-grid">
+      <a href="https://github.com/Dave9-wrld" class="social-card" target="_blank">
+        <span class="social-icon"><i class="fab fa-github"></i></span>
+        <div class="social-info">
+          <p class="social-platform">GitHub</p>
+          <p class="social-handle">@Dave9-wrld</p>
+        </div>
+        <span class="social-arrow">↗</span>
+      </a>
+      <a href="https://linkedin.com/in/david-agbor" class="social-card" target="_blank">
+        <span class="social-icon"><i class="fab fa-linkedin"></i></span>
+        <div class="social-info">
+          <p class="social-platform">LinkedIn</p>
+          <p class="social-handle">David Agbor</p>
+        </div>
+        <span class="social-arrow">↗</span>
+      </a>
+      <a href="https://www.youtube.com/@curious-Frenzy25" class="social-card" target="_blank">
+        <span class="social-icon"><i class="fab fa-youtube"></i></span>
+        <div class="social-info">
+          <p class="social-platform">YouTube</p>
+          <p class="social-handle">@curious-Frenzy25</p>
+        </div>
+        <span class="social-arrow">↗</span>
+      </a>
+      <a href="https://x.com/Dave_WRLD9" class="social-card" target="_blank">
+        <span class="social-icon"><i class="fab fa-x-twitter"></i></span>
+        <div class="social-info">
+          <p class="social-platform">Twitter / X</p>
+          <p class="social-handle">@Dave_WRLD9</p>
+        </div>
+        <span class="social-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-left">
+      <p class="section-label">Contact</p>
+      <h2 class="contact-title">Let's build<br>something<br>together</h2>
+      <p class="contact-desc">
+        Have a project in mind, a collab idea, or just want to say hi?
+        Fill the form or reach out directly — I reply fast.
+      </p>
+    </div>
+    <div class="contact-right">
+      <form class="contact-form" action="https://formspree.io/f/meewdawq" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-input form-textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary contact-submit">Send Message ↗</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <span>David Agbor</span> · 2026</p>
+  </footer>
+
+</body>
+</html>
