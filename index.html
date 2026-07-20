@@ -9,19 +9,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-
   <div class="bg-effects">
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
     <div class="orb orb-3"></div>
   </div>
-
-
   <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
   <label for="nav-toggle" class="nav-overlay"></label>
-
-
   <nav>
     <span class="nav-logo">David Agbor</span>
     <ul class="nav-links">
@@ -42,7 +36,6 @@
       </label>
     </div>
   </nav>
-
   
   <section class="hero">
     <div class="hero-left">
@@ -67,10 +60,7 @@
       </div>
     </div>
   </section>
-
   <div class="divider"></div>
-
-
   <section class="about" id="about">
     <div class="about-image">
       <img src="images/WhatsApp Image 2026-06-15 at 10.18.44 AM.jpeg" alt="David Agbor" class="about-img">
@@ -98,14 +88,11 @@
       </div>
     </div>
   </section>
-
   <div class="divider"></div>
-
   <!-- SKILLS -->
   <section class="skills" id="skills">
     <p class="section-label">My Skills</p>
     <h2 class="skills-title">What I bring<br>to the table</h2>
-
     <p class="skills-subtitle">Frontend</p>
     <div class="skills-grid">
       <div class="skill-card">
@@ -125,7 +112,6 @@
         <p class="skill-label">JavaScript</p>
       </div>
     </div>
-
     <p class="skills-subtitle">Backend &amp; Tools</p>
     <div class="skills-grid">
       <div class="skill-card">
@@ -141,7 +127,6 @@
         <p class="skill-label">Django</p>
       </div>
     </div>
-
     <p class="stack-label">Tools I Use</p>
     <div class="marquee">
       <div class="marquee-track">
@@ -154,30 +139,25 @@
       </div>
     </div>
   </section>
-
   <div class="divider"></div>
-
   <!-- PROJECTS -->
   <section class="projects" id="projects">
     <p class="section-label">My Projects</p>
     <h2 class="projects-title">Things I've<br>built</h2>
-
-    <div class="projects-grid">
-
-      <!-- 01 — Apple Clone (Featured) -->
-      <div class="project-card featured">
-        <div class="project-mockup">
-          <div class="mockup-bar">
-            <span class="mockup-dot"></span>
-            <span class="mockup-dot"></span>
-            <span class="mockup-dot"></span>
-            <span class="mockup-url">apple-clone-nu-ten.vercel.app</span>
+    <!-- Horizontal scroll row -->
+    <div class="projects-row">
+      <!-- 01 — Apple Clone -->
+      <div class="project-card">
+        <div class="project-thumb preview-thumb">
+          <div class="thumb-mockup-bar">
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-url">apple-clone-nu-ten.vercel.app</span>
           </div>
-          <div class="mockup-screen preview-screen">
-            <img class="project-preview-image apple-preview-image" src="images/apple-clone-preview.png" alt="Preview of the Apple Website Clone homepage" loading="lazy">
-          </div>
+          <img class="project-preview-image thumb-preview-image apple-preview-image" src="images/apple-clone-preview.png" alt="Preview of the Apple Website Clone homepage" loading="lazy">
         </div>
-        <div class="project-info">
+        <div class="project-info-small">
           <div class="project-top">
             <span class="project-number">01</span>
             <span class="project-status live-status">Live</span>
@@ -185,9 +165,8 @@
           <h3 class="project-title">Apple Website Clone</h3>
           <p class="project-desc">
             A pixel-perfect replica of apple.com built entirely with HTML and CSS.
-            Features a fully responsive navbar with pure CSS hover dropdowns, frosted
-            glass effects, a CSS-only mobile hamburger menu, and a frosted backdrop
-            that dims on nav hover — zero JavaScript throughout.
+            Features responsive navbar, frosted glass effects, CSS-only hamburger
+            menu, and frosted backdrop — zero JavaScript.
           </p>
           <div class="project-tags">
             <span class="tag">HTML</span>
@@ -201,7 +180,6 @@
           </div>
         </div>
       </div>
-
       <!-- 02 — Opay Clone -->
       <div class="project-card">
         <div class="project-thumb opay-thumb">
@@ -236,7 +214,6 @@
           </div>
         </div>
       </div>
-
       <!-- 03 — Portfolio -->
       <div class="project-card">
         <div class="project-thumb portfolio-thumb preview-thumb">
@@ -271,18 +248,54 @@
           </div>
         </div>
       </div>
-
+      <!-- 04 — Aura Studio -->
+      <div class="project-card">
+        <div class="project-thumb aura-thumb preview-thumb">
+          <div class="thumb-mockup-bar">
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-dot"></span>
+            <span class="thumb-url">aura-studio-bice.vercel.app</span>
+          </div>
+          <img class="project-preview-image thumb-preview-image aura-preview-image" src="images/aura-studio-preview.png" alt="Preview of Aura Studio — London Design Agency website" loading="lazy">
+        </div>
+        <div class="project-info-small">
+          <div class="project-top">
+            <span class="project-number">04</span>
+            <span class="project-status live-status">Live</span>
+          </div>
+          <h3 class="project-title">Aura Studio</h3>
+          <p class="project-desc">
+            A London-based design agency landing page with cinematic hero image
+            crossfade, serif typography, scroll-reveal animations, elegant gold
+            accents, and a fully responsive contact form — built with HTML, CSS
+            and vanilla JavaScript.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://aura-studio-bice.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project-primary">Live Preview ↗</a>
+            <a href="https://github.com/Dave9-wrld" target="_blank" class="btn-project-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator dots -->
+    <div class="scroll-hint">
+      <span class="scroll-hint-text">Scroll to see more →</span>
     </div>
   </section>
-
   <div class="divider"></div>
-
   <!-- EXPERIENCE -->
   <section class="experience" id="experience">
     <p class="section-label">Experience</p>
     <h2 class="experience-title">My journey<br>so far</h2>
     <div class="timeline">
-
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
@@ -305,7 +318,6 @@
           </div>
         </div>
       </div>
-
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
@@ -327,12 +339,9 @@
           </div>
         </div>
       </div>
-
     </div>
   </section>
-
   <div class="divider"></div>
-
   <!-- SOCIALS -->
   <section class="socials" id="socials">
     <p class="section-label">Socials</p>
@@ -372,9 +381,7 @@
       </a>
     </div>
   </section>
-
   <div class="divider"></div>
-
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="contact-left">
@@ -404,29 +411,22 @@
       </form>
     </div>
   </section>
-
   <!-- FOOTER -->
   <footer class="footer">
     <p>Designed &amp; Built by <span>David Agbor</span> · 2026</p>
   </footer>
-
-
   <script>
     const contactForm = document.querySelector('.contact-form');
-
     if (contactForm) {
       const statusMessage = contactForm.querySelector('.form-status');
       const submitButton = contactForm.querySelector('.contact-submit');
       const defaultButtonText = submitButton.textContent;
-
       contactForm.addEventListener('submit', async (event) => {
         event.preventDefault();
-
         statusMessage.textContent = 'Sending...';
         statusMessage.className = 'form-status';
         submitButton.disabled = true;
         submitButton.textContent = 'Sending...';
-
         try {
           const response = await fetch(contactForm.action, {
             method: contactForm.method,
@@ -435,11 +435,9 @@
               Accept: 'application/json'
             }
           });
-
           if (!response.ok) {
             throw new Error('Formspree request failed');
           }
-
           contactForm.reset();
           statusMessage.textContent = 'Message sent. I will get back to you soon.';
           statusMessage.classList.add('success');
@@ -453,6 +451,5 @@
       });
     }
   </script>
-
 </body>
 </html>
