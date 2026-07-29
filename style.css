@@ -499,7 +499,7 @@ nav {
 /* ── PROJECTS — HORIZONTAL SCROLL ROW ── */
 .projects {
   max-width: 100%;
-  padding: 80px 24px 120px;
+  padding: 72px 24px 110px;
   scroll-margin-top: 100px;
 }
 .projects-title {
@@ -507,7 +507,7 @@ nav {
   font-size: clamp(36px, 4.5vw, 56px);
   line-height: 1.15;
   font-weight: 700;
-  margin-bottom: 50px;
+  margin-bottom: 38px;
   max-width: 1140px;
   margin-left: auto;
   margin-right: auto;
@@ -520,16 +520,20 @@ nav {
 }
 /* The horizontal scrolling container */
 .projects-row {
+  --project-row-inset: max(0px, calc((100% - 1140px) / 2));
   display: flex;
-  gap: 24px;
+  align-items: stretch;
+  gap: 18px;
   overflow-x: auto;
   overflow-y: hidden;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: x proximity;
+  scroll-padding-left: var(--project-row-inset);
+  scroll-padding-right: var(--project-row-inset);
   scroll-behavior: smooth;
-  padding: 12px 0 32px;
+  padding: 8px 0 30px;
   /* Inset padding so first/last cards align with content */
-  padding-left: max(24px, calc((100vw - 1140px) / 2));
-  padding-right: max(24px, calc((100vw - 1140px) / 2));
+  padding-left: var(--project-row-inset);
+  padding-right: var(--project-row-inset);
   /* Custom scrollbar styling */
   scrollbar-width: thin;
   scrollbar-color: rgba(255, 90, 54, 0.35) rgba(255, 255, 255, 0.04);
@@ -550,14 +554,15 @@ nav {
 }
 /* Each project card in the row */
 .project-card {
-  flex: 0 0 360px;
-  min-width: 320px;
-  max-width: 400px;
+  flex: 0 0 330px;
+  min-width: 300px;
+  max-width: 350px;
+  height: 428px;
   scroll-snap-align: start;
-  background: rgba(17, 17, 17, 0.75);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(22, 22, 22, 0.92), rgba(12, 12, 12, 0.96));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -566,9 +571,9 @@ nav {
               box-shadow 0.3s ease;
 }
 .project-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(255, 90, 54, 0.3);
-  box-shadow: 0 20px 40px rgba(255, 90, 54, 0.12);
+  transform: translateY(-4px);
+  border-color: rgba(255, 90, 54, 0.38);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.34);
 }
 /* Scroll hint */
 .scroll-hint {
@@ -592,7 +597,7 @@ nav {
 }
 /* Project thumbnail area */
 .project-thumb {
-  height: 200px;
+  height: 166px;
   display: flex;
   flex-direction: column;
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
@@ -602,7 +607,7 @@ nav {
   display: flex;
   align-items: center;
   gap: 5px;
-  padding: 10px 14px;
+  padding: 8px 12px;
   background: rgba(0, 0, 0, 0.3);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   flex-shrink: 0;
@@ -615,8 +620,8 @@ nav {
   margin-left: 8px;
   background: rgba(0, 0, 0, 0.3);
   border-radius: 4px;
-  padding: 3px 12px;
-  font-size: 11px;
+  padding: 3px 10px;
+  font-size: 10px;
   color: #666;
   flex: 1;
   text-align: center;
@@ -663,8 +668,8 @@ nav {
   backface-visibility: hidden;
 }
 .thumb-preview-image {
-  top: 37px;
-  height: calc(100% - 37px);
+  top: 33px;
+  height: calc(100% - 33px);
 }
 .apple-preview-image {
   object-position: center 18%;
@@ -686,24 +691,25 @@ nav {
 }
 /* Project info area */
 .project-info-small {
-  padding: 24px;
+  padding: 18px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
   flex: 1;
+  min-height: 0;
 }
 .project-top { display: flex; align-items: center; justify-content: space-between; }
-.project-number { font-size: 12px; font-weight: 700; color: #ff5a36; letter-spacing: 2px; }
+.project-number { font-size: 11px; font-weight: 700; color: #ff5a36; letter-spacing: 1.8px; }
 .project-status {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   color: #4ade80;
   background: rgba(74, 222, 128, 0.1);
   border: 1px solid rgba(74, 222, 128, 0.2);
-  padding: 4px 12px;
-  border-radius: 50px;
+  padding: 4px 9px;
+  border-radius: 999px;
 }
 .live-status {
   color: #60a5fa;
@@ -723,19 +729,42 @@ nav {
 }
 .project-title {
   font-family: 'Playfair Display', serif;
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.15;
 }
-.project-desc { font-size: 14px; line-height: 1.75; color: #aaa; flex: 1; }
-.project-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.project-links { display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap; }
+.project-desc {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #b6b6b6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.project-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+.project-tags .tag {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #d8d8d8;
+  background: rgba(255, 255, 255, 0.055);
+  cursor: default;
+}
+.project-tags .tag:hover {
+  background: rgba(255, 90, 54, 0.16);
+  border-color: rgba(255, 90, 54, 0.35);
+  color: #ffb7a7;
+  box-shadow: none;
+  transform: none;
+}
+.project-links { display: flex; gap: 8px; margin-top: 2px; flex-wrap: wrap; }
 .btn-project-primary {
   background: white;
   color: black;
-  padding: 9px 18px;
-  border-radius: 10px;
-  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12px;
   font-weight: 700;
   font-family: 'Inter', sans-serif;
   text-decoration: none;
@@ -748,9 +777,9 @@ nav {
 .btn-project-secondary {
   background: transparent;
   color: white;
-  padding: 9px 18px;
-  border-radius: 10px;
-  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12px;
   font-family: 'Inter', sans-serif;
   text-decoration: none;
   border: 1.5px solid rgba(255, 255, 255, 0.15);
@@ -975,7 +1004,7 @@ nav {
   .contact-left, .contact-right { width: 100%; }
   /* Projects row adjusts card width on tablet */
   .project-card {
-    flex: 0 0 340px;
+    flex: 0 0 320px;
     min-width: 300px;
   }
 }
@@ -1122,16 +1151,20 @@ nav {
   .projects-row {
     padding-left: 20px;
     padding-right: 20px;
+    scroll-padding-left: 20px;
+    scroll-padding-right: 20px;
   }
   .project-card {
     flex: 0 0 calc(100vw - 72px);
     min-width: calc(100vw - 72px);
+    height: 410px;
   }
   .scroll-hint {
     padding-left: 20px;
     padding-right: 20px;
   }
-  .project-info-small { padding: 20px; }
+  .project-thumb { height: 150px; }
+  .project-info-small { padding: 18px; }
   .project-links { flex-wrap: wrap; }
   /* EXPERIENCE */
   .experience { padding: 50px 20px 80px; }
@@ -1157,5 +1190,6 @@ nav {
   .project-card {
     flex: 0 0 calc(100vw - 60px);
     min-width: calc(100vw - 60px);
+    height: 408px;
   }
 }
