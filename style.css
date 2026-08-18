@@ -885,6 +885,9 @@ nav {
 .aura-preview-image {
   object-position: center 20%;
 }
+.cinesnap-preview-image {
+  object-position: center 10%;
+}
 .preview-thumb::after {
   content: '';
   position: absolute;
